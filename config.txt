@@ -1,0 +1,22 @@
+# of servos
+servoNumber=2
+
+#OSC Section
+oscAddress=10.0.0.60
+oscPort=9005
+
+#Spring effect section
+springSlope=1.0
+springInterpolator=1.0
+springStrength=0.2
+
+#Click effect section
+clickMaxDistance=1.0
+numberofClicks=25
+clickStrength=0.0   
+
+#Wall effect section
+wallStrength=2.0
+
+#Spin effect section
+spinVel=-0.020

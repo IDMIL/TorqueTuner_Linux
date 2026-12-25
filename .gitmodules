@@ -1,0 +1,3 @@
+[submodule "lib/Haptic_Gestures_Library"]
+	path = lib/Haptic_Gestures_Library
+	url = https://github.com/IDMIL/Haptic_Gestures_Library.git
